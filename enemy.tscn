@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://y18hy8iwah2p"]
+
+[ext_resource type="Texture2D" uid="uid://c3ppu7qpvuxpb" path="res://Pictures/pig.webp" id="1_4gyqm"]
+[ext_resource type="Texture2D" uid="uid://crxrqqqhdqjho" path="res://Pictures/wings2-removebg-preview.png" id="2_qi2p4"]
+
+[node name="enemy" type="Node2D" unique_id=771029060]
+
+[node name="pig" type="Sprite2D" parent="." unique_id=1117471690]
+rotation = -0.0016794428
+texture = ExtResource("1_4gyqm")
+
+[node name="wings" type="Sprite2D" parent="pig" unique_id=1578836399]
+z_index = -1
+rotation = -0.017994624
+scale = Vector2(3.8210385, 4.878197)
+texture = ExtResource("2_qi2p4")

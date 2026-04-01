@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://wxcy4uw14b81"]
+
+[ext_resource type="Texture2D" uid="uid://butvlaoi60niq" path="res://Pictures/spongebob.sky.jpg" id="1_4q3kh"]
+[ext_resource type="Texture2D" uid="uid://m2aj7ym1ht00" path="res://Pictures/superman.png" id="2_nlsln"]
+[ext_resource type="Texture2D" uid="uid://r28flu4mfkw5" path="res://Pictures/spongebob.png" id="3_h5njt"]
+[ext_resource type="PackedScene" uid="uid://y18hy8iwah2p" path="res://enemy.tscn" id="4_nlsln"]
+
+[node name="Node2D" type="Node2D" unique_id=1780587538]
+z_index = -2
+scale = Vector2(1, 1.0015818)
+
+[node name="sky" type="Sprite2D" parent="." unique_id=1639954017]
+z_index = -2
+position = Vector2(574, 405.35876)
+scale = Vector2(2.4542153, 2.0790234)
+texture = ExtResource("1_4q3kh")
+
+[node name="superman" type="Sprite2D" parent="sky" unique_id=139115996]
+position = Vector2(-42.376072, 44.661903)
+rotation = 0.74700093
+scale = Vector2(0.30238196, 0.30238193)
+texture = ExtResource("2_nlsln")
+
+[node name="spongebob" type="Sprite2D" parent="sky/superman" unique_id=308664294]
+position = Vector2(-257.9803, 60.509827)
+rotation = -0.747001
+scale = Vector2(0.10732303, 0.107323036)
+texture = ExtResource("3_h5njt")
+
+[node name="enemy" parent="." unique_id=771029060 instance=ExtResource("4_nlsln")]
+position = Vector2(910.00006, 143.77258)
+scale = Vector2(0.16910087, 0.16910087)
+
+[node name="enemy2" parent="." unique_id=1304748834 instance=ExtResource("4_nlsln")]
+position = Vector2(304.00012, 149.7631)
+scale = Vector2(0.16910087, 0.16910087)
+
+[node name="enemy3" parent="." unique_id=1693923191 instance=ExtResource("4_nlsln")]
+position = Vector2(918, 478.24347)
+scale = Vector2(0.16910087, 0.16910087)
